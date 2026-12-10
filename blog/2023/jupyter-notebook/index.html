@@ -13,7 +13,7 @@
   &lt;p&gt;Sorry, the notebook you are looking for does not exist.&lt;/p&gt;
 <span class="cp">{%</span><span class="w"> </span><span class="nt">endif</span><span class="w"> </span><span class="cp">%}</span>
 {:/nomarkdown}
-</code></pre></div></div> <p>Let’s break it down: this is possible thanks to <a href="https://github.com/red-data-tools/jekyll-jupyter-notebook" rel="external nofollow noopener" target="_blank">Jekyll Jupyter Notebook plugin</a> that allows you to embed jupyter notebooks in your posts. It basically calls <a href="https://nbconvert.readthedocs.io/en/latest/usage.html#convert-html" rel="external nofollow noopener" target="_blank"><code class="language-plaintext highlighter-rouge">jupyter nbconvert --to html</code></a> to convert the notebook to an html page and then includes it in the post. Since <a href="https://jekyllrb.com/docs/configuration/markdown/" rel="external nofollow noopener" target="_blank">Kramdown</a> is the default Markdown renderer for Jekyll, we need to surround the call to the plugin with the <a href="https://kramdown.gettalong.org/syntax.html#extensions" rel="external nofollow noopener" target="_blank">::nomarkdown</a> tag so that it stops processing this part with Kramdown and outputs the content as-is.</p> <p>The plugin takes as input the path to the notebook, but it assumes the file exists. If you want to check if the file exists before calling the plugin, you can use the <code class="language-plaintext highlighter-rouge">file_exists</code> filter. This avoids getting a 404 error from the plugin and ending up displaying the main page inside of it instead. If the file does not exist, you can output a message to the user. The code displayed above outputs the following:</p> <div class="jupyter-notebook" style="position: relative; width: 100%; margin: 0 auto;"> <div class="jupyter-notebook-iframe-container"> <iframe src="/assets/jupyter/blog.ipynb.html" style="position: absolute; top: 0; left: 0; border-style: none;" width="100%" height="100%" onload="this.parentElement.style.paddingBottom = (this.contentWindow.document.documentElement.scrollHeight + 10) + 'px'"></iframe> </div> </div> <p>Note that the jupyter notebook supports both light and dark themes.</p> </div> </article> <div id="giscus_thread" style="max-width: 930px; margin: 0 auto;"> <br> <blockquote class="block-danger"> <h5>giscus comments misconfigured</h5> <p>Please follow instructions at <a href="http://giscus.app" rel="external nofollow noopener" target="_blank">http://giscus.app</a> and update your giscus configuration.</p> <p>Missing required keys: <code>repo_id, category_id</code>.</p> </blockquote> </div> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Cumhur Erkut. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. Last updated: December 09, 2026. </div> </footer> <script>
+</code></pre></div></div> <p>Let’s break it down: this is possible thanks to <a href="https://github.com/red-data-tools/jekyll-jupyter-notebook" rel="external nofollow noopener" target="_blank">Jekyll Jupyter Notebook plugin</a> that allows you to embed jupyter notebooks in your posts. It basically calls <a href="https://nbconvert.readthedocs.io/en/latest/usage.html#convert-html" rel="external nofollow noopener" target="_blank"><code class="language-plaintext highlighter-rouge">jupyter nbconvert --to html</code></a> to convert the notebook to an html page and then includes it in the post. Since <a href="https://jekyllrb.com/docs/configuration/markdown/" rel="external nofollow noopener" target="_blank">Kramdown</a> is the default Markdown renderer for Jekyll, we need to surround the call to the plugin with the <a href="https://kramdown.gettalong.org/syntax.html#extensions" rel="external nofollow noopener" target="_blank">::nomarkdown</a> tag so that it stops processing this part with Kramdown and outputs the content as-is.</p> <p>The plugin takes as input the path to the notebook, but it assumes the file exists. If you want to check if the file exists before calling the plugin, you can use the <code class="language-plaintext highlighter-rouge">file_exists</code> filter. This avoids getting a 404 error from the plugin and ending up displaying the main page inside of it instead. If the file does not exist, you can output a message to the user. The code displayed above outputs the following:</p> <div class="jupyter-notebook" style="position: relative; width: 100%; margin: 0 auto;"> <div class="jupyter-notebook-iframe-container"> <iframe src="/assets/jupyter/blog.ipynb.html" style="position: absolute; top: 0; left: 0; border-style: none;" width="100%" height="100%" onload="this.parentElement.style.paddingBottom = (this.contentWindow.document.documentElement.scrollHeight + 10) + 'px'"></iframe> </div> </div> <p>Note that the jupyter notebook supports both light and dark themes.</p> </div> </article> <div id="giscus_thread" style="max-width: 930px; margin: 0 auto;"> <br> <blockquote class="block-danger"> <h5>giscus comments misconfigured</h5> <p>Please follow instructions at <a href="http://giscus.app" rel="external nofollow noopener" target="_blank">http://giscus.app</a> and update your giscus configuration.</p> <p>Missing required keys: <code>repo_id, category_id</code>.</p> </blockquote> </div> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Cumhur Erkut. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. Last updated: December 10, 2026. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
@@ -80,7 +80,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/talks/";
           },
-        },{id: "post-earned-aistor-opensharing-digital-credential",
+        },{id: "post-mlme26-mini-projects-are-in",
+        
+          title: "MLME26 mini-projects are in",
+        
+        description: "35 mini-projects across 7 multimedia topics, grouped by a graph of their similarities",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/mlme26-mini-projects/";
+          
+        },
+      },{id: "post-earned-aistor-opensharing-digital-credential",
         
           title: "Earned: AIStor OpenSharing digital credential",
         
@@ -527,10 +538,12 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/%F0%9F%A5%87%20x%202%20Hackathon%20wins%20in%20a%20week!/";
-            },},{id: "news-mlme-39-25-mini-projects-are-awesome-students-leveraged-a-wide-array-of-machine-learning-models-to-solve-diverse-media-experiences-ranging-from-interactive-gaming-and-gesture-control-to-complex-data-analysis-and-audio-recognition-these-projects-are-mostly-demonstrated-with-real-time-inference-in-the-following-key-domains-interactive-gaming-and-simulation-gesture-recognition-and-control-systems-audio-and-emotion-recognition-computer-vision-for-object-detection-and-sorting-recommender-systems-and-data-analysis-i-am-very-proud-of-the-outcomes-congratulate-all-submitting-students-and-welcome-them-to-the-world-of-ml-ai-inference",
-          title: '🎓 MLME&amp;#39;25 mini-projects are awesome! Students leveraged a wide array of machine learning...',
+            },},{id: "news-mlme-25-mini-projects-are-awesome",
+          title: '🎓 MLME’25 mini-projects are awesome!',
           description: "",
-          section: "News",},{id: "news-anders-39-phd-work-on-real-time-voice-transformation-training-is-selected-the-euro-cc-dk-use-case-of-the-month-7-https-www-linkedin-com-posts-eurocc-denmark-ssl-gpu-hpc-activity-7440010767111823371-a6cd-cumhur-is-accepted-to-the-elevenlabs-professor-impact-program-https-elevenlabs-io-impact-professors",
+          section: "News",handler: () => {
+              window.location.href = "/news/Machine%20Learning%20for%20Media%20Experiences/";
+            },},{id: "news-anders-39-phd-work-on-real-time-voice-transformation-training-is-selected-the-euro-cc-dk-use-case-of-the-month-7-https-www-linkedin-com-posts-eurocc-denmark-ssl-gpu-hpc-activity-7440010767111823371-a6cd-cumhur-is-accepted-to-the-elevenlabs-professor-impact-program-https-elevenlabs-io-impact-professors",
           title: '🚀 Anders&amp;#39; PhD work on real-time voice transformation training is selected the [EURO-CC...',
           description: "",
           section: "News",},{id: "news-i-39-m-excited-to-be-one-of-the-first-1-000-quantum-programming-pioneers",
@@ -538,7 +551,10 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/quantum-programming-pioneers/";
-            },},{id: "projects-project-1",
+            },},{id: "news-35-mlme26-mini-projects-are-in-covering-7-broad-multimedia-topics-once-again-beyond-expectations",
+          title: '🎓 35 MLME26 mini-projects are in, covering 7 broad multimedia topics, once again...',
+          description: "",
+          section: "News",},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
           section: "Projects",handler: () => {
