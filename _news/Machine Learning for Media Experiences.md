@@ -1,7 +1,8 @@
 ---
 layout: post
+title: 🎓 MLME’25 mini-projects are awesome!
 date: 2025-12-11 16:59:00-0400
-inline: true
+inline: false
 related_posts: false
 ---
 
